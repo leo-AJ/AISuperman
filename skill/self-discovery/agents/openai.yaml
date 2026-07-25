@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self Discovery"
+  short_description: "Discover your strengths, weaknesses, and talents"
+  default_prompt: "Use $self-discovery to help me analyze my strengths, weaknesses, and discover my unique talents through a structured self-reflection interview."
